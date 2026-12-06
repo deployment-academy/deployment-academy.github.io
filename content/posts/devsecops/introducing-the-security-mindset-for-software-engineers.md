@@ -12,17 +12,13 @@ tags:
   - "cybersecurity"
 ---
 
-Back in 2023, I started writing an article about what I thought software engineers should keep in mind regarding application security. It wasn't about tools, libraries, or techniques. It was about general ideas that could shape how they think security while building software.
+Back in 2023, I started writing an article about what I thought software engineers should keep in mind regarding application security. It wasn't about tools, libraries, or techniques. It was about general ideas that could shape how they think about security while building software.
 
-I never got to finish or publish it. Recently, I decided to revisit that material, and spent some time updating it refreshing some ideas.
+I never finished or published it. Recently, I revisited that material and spent some time updating and refreshing some ideas.
 
 <!--more-->
 
-What started as a single post I decided to break into a short series of four articles. It's a compilation of ideas I consider important for software engineers to keep in mind, particularly those that can help them recognize common security issues and make better decisions while building software.
-
-The intended audience is software engineers. Because of that, I've deliberately left out some topics, particularly the detailed implementation of security tools and controls. My goal is to help engineers develop a security mindset rather than provide a comprehensive guide to implementing application security tools (which may be another post down the road).
-
-Below are the four posts in the series:
+What started as a single post is now a short series of four articles.
 
 - [Part 1: When Your Software Is Open to the World](https://deployment.properties/posts/devsecops/when-your-software-is-open-to-the-world/)
 - [Part 2: A Vulnerability Is Often Just the Beginning](https://deployment.properties/posts/devsecops/a-vulnerability-is-often-just-the-beginning/)
